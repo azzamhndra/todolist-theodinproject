@@ -1,0 +1,194 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins";
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    line-height: 1.5;
+    background: #6d6d6d;
+    color: #111;
+}
+
+.modal--add-project {
+    width: 500px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background: white;
+    margin: 1rem;
+}
+
+.modal__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #E1E0E0;
+    padding: 9px 14px;
+}
+
+.modal__title,
+.modal__close-btn {
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.modal__close-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.modal__body {
+    padding: 9px 14px;
+}
+
+.modal__form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.modal__form-group {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+.modal__label {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 3px;
+}
+
+.modal__input {
+    padding: 8px;
+    font-weight: 500;
+    font-size: 14px;
+    border: 1px solid #E1E0E0;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.modal__input:focus {
+    outline: none;
+    border-color: #888;
+}
+
+.modal__footer {
+    padding: 9px 14px;
+    border-top: 1px solid #E1E0E0;
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.modal__cancel-btn,
+.modal__addtask-btn {
+    padding: 8px 20px;
+    font-size: 14px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.modal__addtask-btn {
+    background-color: #2645CE;
+    color: white;
+}
+
+.modal__cancel-btn {
+    background-color: #E1E0E0;
+    color: #111;
+}
+
+.modal__addtask-btn:hover {
+    background-color: #0b2bb8;
+}
+
+.modal__cancel-btn:hover {
+    background-color: #f0f0f0;
+}
+
+.color-picker {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding: 8px;
+    font-size: 14px;
+    border: 1px solid #E1E0E0;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.color-picker__dot {
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+    display: inline-block;
+    margin-right: 8px;
+    background: rgb(84, 84, 84);
+}
+
+.color-picker__selected {
+    display: flex;
+    align-items: center;
+}
+
+.color-picker__options {
+    position: absolute;
+    background-color: white;
+    right: 0;
+    top: 100%;
+    border: 1px solid #E1E0E0;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    border-radius: 5px;
+    display: none;
+    padding: 4px;
+}
+
+.color-picker__options.active {
+    display: block;
+}
+
+.color-picker__arrow {
+    transition: transform ease 0.3s;
+}
+
+.color-picker__arrow.active {
+    transform: rotate(180deg);
+}
+
+.color-picker__option {
+    padding: 8px;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border-radius: 5px;
+    transition: all ease 0.3s;
+}
+
+.color-picker__option:hover {
+    background-color: #e6e6e6;
+}
+
+.color-picker__dot {
+    height: 11px;
+    width: 11px;
+    border-radius: 50%;
+}
+
+.color-picker__dot--red { background-color: #CF473A; }
+.color-picker__dot--green { background-color: #369307; }
+.color-picker__dot--blue { background-color: #2A67E2; }

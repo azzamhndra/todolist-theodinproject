@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css"
+    rel="stylesheet"
+    />
+    <title>Todolist</title>
+</head>
+<body>
+
+    <div class="modal modal--add-project">
+        <div class="modal__header">
+            <h1 class="modal__title">Add Project</h1>
+            <button class="modal__close-btn"><i class="ri-close-fill"></i></button>
+        </div>
+
+        <div class="modal__body">
+            <form action="" class="modal__form">
+                <div class="modal__form-group">
+                    <label for="project-name" class="modal__label">Name</label>
+                    <input type="text" id="project-name" class="modal__input" required />
+                </div>
+
+                <div class="modal__form-group">
+                    <label for="project-color" class="modal__label">Color</label>
+
+                    <div class="color-picker">
+                        <div class="color-picker__selected" tabindex="0">
+                            <div class="color-picker__dot"></div>
+                            <p class="color-picker__text">Select a color</p>
+                        </div>
+                        <i class="ri-arrow-down-s-line color-picker__arrow"></i>
+                    </div>
+
+                    <div class="color-picker__options">
+                        <div class="color-picker__option color-picker__option--red" data-value="red">
+                            <div class="color-picker__dot color-picker__dot--red"></div>
+                            <p class="color-picker__label">Red</p>
+                        </div>
+
+                        <div class="color-picker__option color-picker__option--green" data-value="green">
+                            <div class="color-picker__dot color-picker__dot--green"></div>
+                            <p class="color-picker__label">Green</p>
+                        </div>
+
+                        <div class="color-picker__option color-picker__option--blue" data-value="blue">
+                            <div class="color-picker__dot color-picker__dot--blue"></div>
+                            <p class="color-picker__label">Blue</p>
+                        </div>
+                    </div>
+                </div>
+            </form>
+        </div>
+        <div class="modal__footer">
+            <button class="modal__cancel-btn">Cancel</button>
+            <button class="modal__addtask-btn">Add</button>
+        </div>
+    </div>
+    
+</body>
+</html>
